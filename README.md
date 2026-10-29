@@ -1,4 +1,6 @@
-# Factor Premia in the DAX
+![DAX Quant Research](docs/banner.png)
+
+# DAX Quant Research
 
 [![Update research](https://github.com/Tristan-sketch/dax-quant-research/actions/workflows/update.yml/badge.svg)](https://github.com/Tristan-sketch/dax-quant-research/actions/workflows/update.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
@@ -6,7 +8,7 @@
 ![LaTeX](https://img.shields.io/badge/paper-LaTeX-008080?logo=latex&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A point-in-time study of five price-based equity factors inside the DAX, benchmarked against the DAX
+Factor premia in the DAX: a point-in-time study of five price-based equity factors, benchmarked against the DAX
 performance index and the S&P 500 (in euros). The project produces a LaTeX paper and a static website,
 and both rebuild themselves from raw data every month.
 
@@ -23,7 +25,7 @@ and both rebuild themselves from raw data every month.
 | Silent data errors | Unadjusted splits, spin-off ex-dates and bad ticks are corrected explicitly and every fix is listed in the paper |
 | Trades at the same close that produced the signal | Trades one day later, pays 10 bps per side plus 25 bps p.a. lending fees on shorts |
 | Reports the best of many variants | Runs a 36-variant robustness grid and reports the deflated Sharpe ratio and Holm-adjusted p-values |
-| Parameters tuned until it works | Factor definitions come straight from the papers and were frozen on 2026-10-14; every later month is true out-of-sample data |
+| Parameters tuned until it works | Factor definitions come straight from the papers and were frozen on 2026-10-14; every month from November 2026 on is true out-of-sample data |
 
 ## Results
 
@@ -50,6 +52,8 @@ or `latexmk` (MiKTeX / TeX Live); without one, everything except the PDF still b
 | `Alles_aktualisieren.bat` | Downloads fresh data, reruns the whole study, rebuilds figures, paper and website, then opens it | about 2 minutes |
 
 The website runs at `http://localhost:8765` until the console window is closed.
+
+The Windows launchers have German names: *Website starten* means "open website", *Alles aktualisieren* means "update everything".
 
 **From a terminal:**
 
